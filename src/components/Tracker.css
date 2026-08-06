@@ -1,0 +1,67 @@
+:root{
+    --bg-dark: oklch(0.1 0.045 264);
+    --bg: oklch(0.15 0.045 264);
+    --bg-light: oklch(0.2 0.045 264);
+    --text: oklch(0.96 0.09 264);
+    --text-muted: oklch(0.76 0.09 264);
+    --highlight: oklch(0.5 0.09 264);
+    --border: oklch(0.4 0.09 264);
+    --border-muted: oklch(0.3 0.09 264);
+    --primary: oklch(0.76 0.1 264);
+    --secondary: oklch(0.76 0.1 84);
+    --danger: oklch(0.7 0.09 30);
+    --warning: oklch(0.7 0.09 100);
+    --success: oklch(0.7 0.09 160);
+    --info: oklch(0.7 0.09 260);
+}
+
+body{
+    background-color: var(--bg-dark);
+    color: var(--text-muted);
+
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    font-size: 22.5px;
+
+    justify-content: center;
+    align-items: center;
+
+}
+
+h2, h3 {
+    color: var(--text);
+}
+
+.container{
+    margin-top: 20px;
+    background-color: var(--bg);
+    width: 90vw;
+    height: fit-content;
+    padding: 1px;
+
+    border-radius: 5px;
+    border: var(--border) solid 1px
+}
+
+.subContainer{
+    background-color: var(--bg-light);
+    padding-left: 12px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin: 15px;
+
+    border-radius: 5px;
+    border: var(--border-muted) solid 1px
+}
+
+.rotateTime{
+    position: absolute;
+    right: 15px;
+    bottom: 0px;
+
+    font-size: 25px;
+}
+
+.modifier{
+    color: var(--secondary);
+}
