@@ -1,27 +1,13 @@
 import { useState, useEffect } from 'react';
 import './Tracker.css'
 
-export default function Tracker() {
+export default function Tracker(props) {
     const PIVOT_DATE = "2026-08-06"; // YYYY-MM-DD
     const PIVOT_HOUR = 22;           // 0-23
     const PIVOT_MODIFIER = 'Exploding';
 
     // Fill in accurate descriptions/effects for each — placeholders below
-    const MODIFIER_INFO = {
-        Speedy:      { description: 'Enemies move faster.', effect: '+Speed' },
-        Glass:       { description: 'Enemies have reduced health.', effect: '-Health' },
-        Quarantine:  { description: 'Restricted placement/zones.', effect: 'Zone limit' },
-        Fog:         { description: 'Reduced visibility on the map.', effect: '-Visibility' },
-        Limitation:  { description: 'Limits on tower placement or upgrades.', effect: 'Placement cap' },
-        Flying:      { description: 'More flying enemies appear.', effect: '+Flying enemies' },
-        Jailed:      { description: 'Certain towers restricted.', effect: 'Tower lock' },
-        Exploding:   { description: 'Enemies explode on death.', effect: 'AoE on death' },
-        Inflation:   { description: 'Costs increased.', effect: '+Cost' },
-        Committed:   { description: 'Cannot sell towers once placed.', effect: 'No selling' },
-        Hidden:      { description: 'More hidden/invisible enemies.', effect: '+Hidden enemies' },
-        Broke:       { description: 'Reduced starting/earned cash.', effect: '-Cash' },
-        Healthy:     { description: 'Enemies have increased health.', effect: '+Health' },
-    };
+    let MODIFIER_INFO = props.MODIFIER_INFO
 
     const MODIFIERS = Object.keys(MODIFIER_INFO);
 
@@ -95,7 +81,6 @@ export default function Tracker() {
                 <p>{currentInfo.description}</p>
                 <p><strong>Effect:</strong> {currentInfo.effect}</p>
             </div>
-            
             <div className='subContainer'>
                 <h3>Next Modifier: <label className='modifier'>{nextModifier}</label></h3>
                 <p>{nextInfo.description}</p>

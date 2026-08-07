@@ -1,0 +1,39 @@
+#modifiers{
+    max-width: 40vw;
+    margin: 8px;
+}
+
+#modifierName{
+    font-size: 30px;
+    margin-bottom: 0px;
+    margin-top: 10px;
+}
+
+#modifierDescription{
+    font-size: 20px;
+    font-size: 15px;
+}
+
+#trialRewardsTitle{
+    font-size: 22px;
+    margin-bottom: 0px;
+}
+
+#trialRewards{
+    margin-top: 2px;
+    font-size: 15px;
+}
+
+#modifierRewardsTitle{
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+#modifierRewards{
+    margin-top: 0px;
+}
+
+#modifierContainer{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Forces exactly 2 equal columns */
+}

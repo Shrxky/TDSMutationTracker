@@ -33,7 +33,7 @@ h2, h3 {
 }
 
 .container{
-    margin-top: 20px;
+    margin-top: 15px;
     background-color: var(--bg);
     width: 90vw;
     height: fit-content;
@@ -55,13 +55,24 @@ h2, h3 {
 }
 
 .rotateTime{
-    position: absolute;
+    position: fixed;
     right: 15px;
     bottom: 0px;
 
     font-size: 25px;
+
+    background-color: var(--bg-light);
+    padding: 12px;
+
+    border-radius: 5px;
+    border: var(--border-muted) solid 1px
 }
 
 .modifier{
     color: var(--secondary);
 }
+
+h1{
+    margin-bottom: 5px;
+}
+
